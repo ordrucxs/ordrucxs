@@ -1,7 +1,7 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=006400&height=120&section=header" alt="Header Wave"/>
+  <img width="100%" src="https://vercel.app" alt="Header Wave"/>
 
-  <a href="https://git.io/typing-svg">
+  <a href="https://git.io">
     <img src="https://demolab.com!" alt="Typing SVG" />
   </a>
 </div>
@@ -20,7 +20,6 @@
 
 <div align="center">
   <img height="50" src="https://jsdelivr.net" alt="Java" />
-  <!-- Adicione outras tecnologias aqui seguindo o mesmo padrão, ex: Git, HTML, CSS, SQL -->
 </div>
 
 ---
@@ -34,4 +33,4 @@
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=006400&height=120&section=footer" alt="Footer Wave"/>
+<img width="100%" src="https://vercel.app" alt="Footer Wave"/>
