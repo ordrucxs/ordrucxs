@@ -33,14 +33,14 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ordrucxs&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" alt="GitHub Stats de ordrucxs"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ordrucxs&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=ordrucxs&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
+  &nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ordrucxs&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ordrucxs&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=ordrucxs&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
-
 ---
 
 ### 🚀 O que estou construindo / estudando
