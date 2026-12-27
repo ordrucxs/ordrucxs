@@ -32,16 +32,14 @@
 
 ### 📊 GitHub Stats
 
-<div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=ordrucxs&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ordrucxs&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ordrucxs&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" alt="GitHub Stats de ordrucxs"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ordrucxs&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top Languages"/>
+</p>
 
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ordrucxs&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ordrucxs&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</p>
 
 ---
 
